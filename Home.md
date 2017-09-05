@@ -11,3 +11,5 @@ Welcome to the angularBasics wiki!
 4. TypeScript ID's can be used.
 5. Strict null checks.
 6. Conversion of (.js) file to (.ts) file is pretty easy to do as just rename of file extension needs to be done.
+
+**TypeScript Documentation Link:** https://www.typescriptlang.org/docs/handbook/basic-types.html
